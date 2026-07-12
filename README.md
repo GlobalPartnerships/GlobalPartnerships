@@ -1,4 +1,4 @@
-# Hi there i am CEO of Global Partnerships Multidisciplinary Firm👋
+# Hi there I am Director of Global Partnerships Multidisciplinary Firm👋
 
 ![Role](https://img.shields.io/badge/Role-Operations%20%7C%20VP%20of%20Ops-black)
 ![Background](https://img.shields.io/badge/Background-Mathematician%20%7C%20STEM%20DNA-blue)
