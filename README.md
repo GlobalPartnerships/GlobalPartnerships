@@ -1,36 +1,63 @@
-# Hi there I am Director of Global Partnerships Multidisciplinary Firm👋
+# Hi, I'm Marcela Sánchez Vargas 👋
 
-![Role](https://img.shields.io/badge/Role-Operations%20%7C%20VP%20of%20Ops-black)
-![Background](https://img.shields.io/badge/Background-Mathematician%20%7C%20STEM%20DNA-blue)
-![Stack](https://img.shields.io/badge/Stack-n8n%20%7C%20Docker%20%7C%20SQL%20%7C%20Python%20%7C%20Git-green)
-
-### Today
-* 🔭 **I’m currently researching:** Business automation architecture, data workflows, and operational efficiency for C-level decision-making.
-* 🛠️ **I’m currently learning everything about:** Advanced low-code architectures, containerized microservices, and data infrastructure optimization.
-* 💬 **Ask me about:** Tech translation (bridging science and software with business strategy), operations scalability, private equity operations, and software M&A.
+### Strategic Operator & Tech-Enabled Executive | Director at GPMF
+**Bridging Business Strategy, Mathematical Logic & Resilient Automation Systems**
 
 ---
 
-### Projects & Operations
-* 🏢 **GPMF:** Leading business strategy and data-driven architectures as CEO & Co-Founder, focusing on fractional executive operations.
-* ⚙️ **Automation Stack:** Designing, deploying, and maintaining self-hosted n8n infrastructure with Docker to automate complex corporate workflows.
-* 🏡 **Casa Normandía:** Architecting digital infrastructure, automated booking architectures, and hospitality management systems.
-* 🌾 **Agro-Logistics:** Engineering supply chain tracking, production metrics, and logistics distribution data for agricultural production.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7A0F32?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcelasanchezintercultural)
+[![Firm](https://img.shields.io/badge/Firm-GPMF_S.A.S.-2E2E2E?style=flat-square)](https://globalpartnerships.co)
+[![Focus](https://img.shields.io/badge/Focus-B2B_Automation_&_Operations-7A0F32?style=flat-square)](https://github.com)
 
 ---
 
-### 🛠️ Tech Stack & Operations Toolkit
-* **Languages & Data:** SQL, Python, Git
-* **Automation & DevOps:** self-hosted n8n, Docker containers, Microservices
-* **Business Operations:** Org Architecture, KPI Cadence, CRM Optimization, Cross-functional Accountability
+## 🧭 About Me
+
+I work at the intersection of **business operations**, **systems architecture**, and **technology translation**. With an analytical foundation in **mathematics** and an international master's degree from **Freie Universität Berlin**, I partner with C-Level executives and engineering teams to transform strategic mandates into clean, automated, and scalable operational workflows.
 
 ---
 
-### Past
-* **Administrative Director at CEMarin (2013 - 2020):** Led international consortium operations, managing complex multi-partner budgets and interdisciplinary programs for seven years.
-* **Academic Background:** Mathematician with a strong analytical focus and a Master’s degree in Intercultural Education from Freie Universität Berlin.
+## ⚡ Current Focus
+
+- 🏗️ **Operations & Automation:** Designing and deploying self-hosted **n8n** and **Docker** workflows for seamless business process automation.
+- 📊 **Executive Data Workflows:** Structuring clean data pipelines and reporting systems for informed executive decision-making.
+- 💬 **Ask Me About:**
+  - **Tech Translation:** Aligning technical engineering teams with business strategy and executive priorities.
+  - **Operational Scalability:** Modernizing operations through containerized microservices and automated workflows.
+  - **International Consortiums:** Managing complex multi-partner programs and institutional operations.
 
 ---
 
-### 📫 How to reach me
-* Connect with me on LinkedIn for professional inquiries, scaling strategies, and operations consulting.
+## 🛠️ Tech Stack & Operations Toolkit
+
+| Area | Technologies & Frameworks |
+| :--- | :--- |
+| **Languages & Data** | Python, SQL, Git / GitHub, REST APIs, JSON |
+| **Automation & DevOps** | Self-hosted n8n, Docker, Docker Compose, Webhooks, Linux |
+| **Operations & Strategy** | Org Architecture, KPI Cadence, Process Optimization, Cross-functional Systems |
+
+---
+
+## 🏢 Projects & Operations
+
+* 🏛️ **GPMF Operations** — Fractional executive operations, digital workflows, and business strategy frameworks.
+* ⚙️ **Automation Stack** — Self-hosted n8n infrastructure deployed with Docker to automate enterprise workflows.
+* 🏡 **Casa Normandía** — Digital management systems and automated reservation architectures for hospitality operations.
+* 🪪 **Digital Card (VCard)** — Interactive modern digital identity interface.
+* 🌾 **Agro-Logistics** — Data tracking architectures and operational distribution metrics.
+
+---
+
+## 🏛️ Background
+
+- **Administrative Director at CEMarin (2013 – 2020):** Led international consortium operations, managing multi-partner programs and interdisciplinary initiatives.
+- **Academic Background:**
+  - **Mathematician** *(Universidad Pedagógica Nacional)* — Analytical modeling and quantitative logic.
+  - **Master’s Degree in Intercultural Education** *(Freie Universität Berlin)* — Cross-border coordination and organizational governance.
+
+---
+
+## 📬 How to Reach Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/marcelasanchezintercultural](https://www.linkedin.com/in/marcelasanchezintercultural)
+- ✉️ **Email:** `contacto.gpmfsas@gmail.com`
