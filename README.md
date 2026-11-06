@@ -1,4 +1,4 @@
-# Hi, I'm Marcela Sánchez Vargas 👋
+At Global Partnerships
 
 ### Strategic Operator & Tech-Enabled Executive | Director at GPMF
 **Bridging Business Strategy, Mathematical Logic & Resilient Automation Systems**
@@ -11,9 +11,9 @@
 
 ---
 
-## 🧭 About Me
+## 🧭 About Us
 
-I work at the intersection of **business operations**, **systems architecture**, and **technology translation**. With an analytical foundation in **mathematics** and an international master's degree from **Freie Universität Berlin**, I partner with C-Level executives and engineering teams to transform strategic mandates into clean, automated, and scalable operational workflows.
+We work at the intersection of **business operations**, **systems architecture**, and **technology translation**. With an analytical foundation in **Maths, Science and Tech** and an internationalexperience we partner with C-Level executives and engineering teams to transform strategic mandates into clean, automated, and scalable operational workflows.
 
 ---
 
@@ -50,10 +50,8 @@ I work at the intersection of **business operations**, **systems architecture**,
 
 ## 🏛️ Background
 
-- **Administrative Director at CEMarin (2013 – 2020):** Led international consortium operations, managing multi-partner programs and interdisciplinary initiatives.
-- **Academic Background:**
-  - **Mathematician** *(Universidad Pedagógica Nacional)* — Analytical modeling and quantitative logic.
-  - **Master’s Degree in Intercultural Education** *(Freie Universität Berlin)* — Cross-border coordination and organizational governance.
+- **Administrative Director at international consortium operations, managing multi-partner programs and interdisciplinary initiatives.
+
 
 ---
 
